@@ -1,7 +1,8 @@
-# UPDATED: 2026-12-14T00:06:16+08:00
+# UPDATED: 2026-12-16T21:31:54+08:00
 DOMAIN-SUFFIX,null
 DOMAIN-SUFFIX,undefined
 DOMAIN,api.segment.io
+DOMAIN,aepxlg.adobe.com
 DOMAIN,data.bilibili.com
 DOMAIN-SUFFIX,femetrics.qagr.io
 DOMAIN,stats.grafana.org
