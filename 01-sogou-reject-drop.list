@@ -1,14 +1,14 @@
-# UPDATED: 2026-11-30T19:45:25+08:00
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
-DOMAIN-SUFFIX,beacon.qq.com
-DOMAIN-SUFFIX,get.sogou.com
-DOMAIN-SUFFIX,ime.sogou.com
-DOMAIN-SUFFIX,sginput.qq.com
-DOMAIN-SUFFIX,macime.sogou.com
-DOMAIN-SUFFIX,pinyin.sogou.com
-DOMAIN-SUFFIX,shouji.sogou.com
-DOMAIN-SUFFIX,account.sogou.com
-DOMAIN,oth.str.mdt.qq.com
+# UPDATED: 2026-12-17T23:17:56+08:00
+7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+.beacon.qq.com
+.get.sogou.com
+.ime.sogou.com
+.sginput.qq.com
+.macime.sogou.com
+.pinyin.sogou.com
+.shouji.sogou.com
+.account.sogou.com
+oth.str.mdt.qq.com
 USER-AGENT,SogouInput
 USER-AGENT,com.sogou.sogouinput.BaseKeyboard
 PROCESS-NAME,SogouInput

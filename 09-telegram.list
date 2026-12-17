@@ -1,19 +1,19 @@
-# UPDATED: 2026-12-08T21:21:53+08:00
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
-DOMAIN-SUFFIX,t.me
-DOMAIN-SUFFIX,tx.me
-DOMAIN-SUFFIX,tg.dev
-DOMAIN-SUFFIX,legra.ph
-DOMAIN-SUFFIX,graph.org
-DOMAIN-SUFFIX,telega.one
-DOMAIN-SUFFIX,telegra.ph
-DOMAIN-SUFFIX,telesco.pe
-DOMAIN-SUFFIX,telegram.me
-DOMAIN-SUFFIX,tdesktop.com
-DOMAIN-SUFFIX,telegram.dog
-DOMAIN-SUFFIX,telegram.org
-DOMAIN-SUFFIX,telegram.space
-DOMAIN-SUFFIX,cdn-telegram.org
+# UPDATED: 2026-12-17T23:17:56+08:00
+7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+.t.me
+.tx.me
+.tg.dev
+.legra.ph
+.graph.org
+.telega.one
+.telegra.ph
+.telesco.pe
+.telegram.me
+.tdesktop.com
+.telegram.dog
+.telegram.org
+.telegram.space
+.cdn-telegram.org
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,91.108.4.0/22,no-resolve
 IP-CIDR,91.108.8.0/21,no-resolve

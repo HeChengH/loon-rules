@@ -1,18 +1,18 @@
-# UPDATED: 2026-12-16T21:31:54+08:00
-DOMAIN-SUFFIX,null
-DOMAIN-SUFFIX,undefined
-DOMAIN,api.segment.io
-DOMAIN,aepxlg.adobe.com
-DOMAIN,data.bilibili.com
-DOMAIN-SUFFIX,femetrics.qagr.io
-DOMAIN,stats.grafana.org
-DOMAIN-SUFFIX,data.grammarly.com
-DOMAIN,stat.youpin.mi.com
-DOMAIN,dataflow.biliapi.com
-DOMAIN,nom.telemetrydeck.com
-DOMAIN-SUFFIX,f-log-assistant.grammarly.io
-DOMAIN-SUFFIX,f-log-extension.grammarly.io
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
+# UPDATED: 2026-12-17T23:17:56+08:00
+.null
+.undefined
+api.segment.io
+aepxlg.adobe.com
+data.bilibili.com
+.femetrics.qagr.io
+stats.grafana.org
+.data.grammarly.com
+stat.youpin.mi.com
+dataflow.biliapi.com
+nom.telemetrydeck.com
+.f-log-assistant.grammarly.io
+.f-log-extension.grammarly.io
+.in.applicationinsights.azure.com
 IP-CIDR,10.72.25.0/24,no-resolve
 IP-CIDR,39.107.15.115/32,no-resolve
 IP-CIDR,47.89.59.182/32,no-resolve
