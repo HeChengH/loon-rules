@@ -1,4 +1,4 @@
-# UPDATED: 2026-12-17T23:17:56+08:00
+# UPDATED: 2026-12-18T16:23:56+08:00
 .null
 .undefined
 api.segment.io
@@ -776,20 +776,20 @@ IP-CIDR,222.221.5.204/32,no-resolve
 IP-CIDR,222.221.5.252/31,no-resolve
 IP-CIDR,223.29.226.200/32,no-resolve
 IP-CIDR,223.82.248.117/32,no-resolve
-IP-CIDR6,2001:240:bb5f:1980:0:1:80b:ad00/128,no-resolve
 IP-CIDR6,2001:240:bb46:8267:0:1:dae1:f840/128,no-resolve
-IP-ASN,1012,no-resolve
+IP-CIDR6,2001:240:bb5f:1980:0:1:80b:ad00/128,no-resolve
 IP-ASN,945,no-resolve
-IP-ASN,401111,no-resolve
-IP-ASN,62853,no-resolve
-IP-ASN,7719,no-resolve
-IP-ASN,54625,no-resolve
-IP-ASN,7257,no-resolve
-IP-ASN,18044,no-resolve
-IP-ASN,62489,no-resolve
+IP-ASN,1012,no-resolve
 IP-ASN,5111,no-resolve
-IP-ASN,14651,no-resolve
+IP-ASN,7257,no-resolve
 IP-ASN,7480,no-resolve
-IP-ASN,61302,no-resolve
+IP-ASN,7719,no-resolve
+IP-ASN,14651,no-resolve
+IP-ASN,18044,no-resolve
+IP-ASN,54625,no-resolve
 IP-ASN,60539,no-resolve
 IP-ASN,60842,no-resolve
+IP-ASN,61302,no-resolve
+IP-ASN,62489,no-resolve
+IP-ASN,62853,no-resolve
+IP-ASN,401111,no-resolve

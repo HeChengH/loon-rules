@@ -1,5 +1,4 @@
-# UPDATED: 2026-12-17T23:17:56+08:00
-7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# UPDATED: 2026-12-18T16:23:56+08:00
 .t.me
 .tx.me
 .tg.dev
@@ -23,8 +22,7 @@ IP-CIDR,95.161.64.0/20,no-resolve
 IP-CIDR,149.154.160.0/20,no-resolve
 IP-CIDR,185.76.151.0/24,no-resolve
 IP-CIDR,194.221.250.50/32,no-resolve
-IP-CIDR6,2001:b28:f23d::/48,no-resolve
-IP-CIDR6,2001:b28:f23f::/48,no-resolve
 IP-CIDR6,2001:67c:4e8::/48,no-resolve
-IP-CIDR6,2001:b28:f23c::/48,no-resolve
+IP-CIDR6,2001:b28:f23c::/47,no-resolve
+IP-CIDR6,2001:b28:f23f::/48,no-resolve
 IP-CIDR6,2a0a:f280::/32,no-resolve
