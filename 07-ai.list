@@ -1,4 +1,4 @@
-# UPDATED: 2026-12-18T16:23:56+08:00
+# UPDATED: 2026-12-24T16:56:53+08:00
 .g.ai
 .x.ai
 .ai.com
@@ -51,6 +51,7 @@ aisandbox-pa.googleapis.com
 bridge.claudeusercontent.com
 server.self-serve.windsurf.com
 robinfrontend-pa.googleapis.com
+geminiweb-pa.clients6.google.com
 alkalicore-pa.clients6.google.com
 daily-cloudcode-pa.googleapis.com
 .generativelanguage.googleapis.com
@@ -128,7 +129,6 @@ alkalimakersuite-pa.clients6.google.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 geminiweb-pa.clients.google.com
-geminiweb-pa.clients6.google.com
 appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
